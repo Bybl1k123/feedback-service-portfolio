@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Тесты
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Окружение
+.env
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
